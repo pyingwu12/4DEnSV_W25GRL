@@ -10,7 +10,7 @@ MATLAB implementation of 4DEnSV (Wu *et al.*, 2026, *GRL*) on the Lorenz-96 mode
 
 ## Quick start
 
-The `Xf` and ESV results used in Wu26 are **prepared in `data/`**.
+The `Xf` (Lorenz ensemble) and ESV results used in Wu26 are **prepared in `data/`**.
 
 1. Open MATLAB and set the **current folder** to this repository root.  
 2. Run **`run_all_plots.m`**, or run individual plotting scripts under **`script/`**, to reproduce the paper figures.
@@ -18,7 +18,7 @@ The `Xf` and ESV results used in Wu26 are **prepared in `data/`**.
 ## For a new experiment
 
 1. Set the **Data I/O filenames** (and parameters as needed) in **`config_Wu26.m`**.  
-2. Run **`run_1_generate_Xf`** — generates a new nsemble trajectories `Xf` (and configurations `cfg`) using the settings in `config_Wu26.m`.  
+2. Run **`run_1_generate_Xf`** — generates a new ensemble trajectories `Xf` (and configurations `cfg`) using the settings in `config_Wu26.m`.  
 3. Run **`run_2_ensv_experiments`** — runs the five Wu26 experiments with `config_Wu26.m` and saves variables for the plotting.  
 4. Run **`run_all_plots.m`** — produces all figures from the new results.
 
